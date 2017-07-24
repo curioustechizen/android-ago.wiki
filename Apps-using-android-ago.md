@@ -3,4 +3,6 @@ If you are using android-ago in your app, please take a moment to tell us about 
 
 * [KloseApp for Android](https://play.google.com/store/apps/details?id=com.knexis.kloseapp) 
 
-* 
+* [DD-WRT Companion](https://play.google.com/store/apps/details?id=org.rm3l.ddwrt)
+
+* [Androcker](https://play.google.com/store/apps/details?id=org.rm3l.container_companion)
