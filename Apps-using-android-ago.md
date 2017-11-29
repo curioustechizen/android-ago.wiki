@@ -6,3 +6,5 @@ If you are using android-ago in your app, please take a moment to tell us about 
 * [DD-WRT Companion](https://play.google.com/store/apps/details?id=org.rm3l.ddwrt)
 
 * [Androcker](https://play.google.com/store/apps/details?id=org.rm3l.container_companion)
+
+* [Engineering Blog Posts](https://play.google.com/store/apps/details?id=com.hneati.engineeringblog)
